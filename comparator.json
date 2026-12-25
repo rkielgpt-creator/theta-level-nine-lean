@@ -1,0 +1,38 @@
+{
+  "challenge_module": "ThetaChallenge",
+  "solution_module": "ThetaOddTransition",
+  "theorem_names": [
+    "ThetaLevelNine.eval_Q8",
+    "ThetaLevelNine.eval_Q10",
+    "ThetaLevelNine.p8_at_pi_window",
+    "ThetaLevelNine.p8_at_fourpi_window",
+    "ThetaLevelNine.p10_at_pi_window",
+    "ThetaLevelNine.p10_at_fourpi_window",
+    "ThetaLevelNine.p8_tail",
+    "ThetaLevelNine.p10_tail",
+    "ThetaLevelNine.phi_ninth_zero",
+    "ThetaLevelNine.phi_eighth_pos",
+    "ThetaLevelNine.phi_tenth_pos",
+    "ThetaLevelNine.level_nine_counterexample",
+    "ThetaLevelNine.phi_derivative_formula",
+    "ThetaLevelNine.level_nine_open_interval",
+    "ThetaLevelNine.local_log_eighth_convex",
+    "ThetaLevelNine.J_far_tail",
+    "ThetaLevelNine.J9_positive_zero",
+    "ThetaLevelNine.phi_real_analytic_everywhere",
+    "ThetaLevelNine.J_real_analytic",
+    "ThetaLevelNine.J9_odd_transition",
+    "ThetaConcavity.ComplexAnalysis.analyticS_eq_sqrt",
+    "ThetaConcavity.ComplexAnalysis.evenCoeff_phi_deriv",
+    "ThetaConcavity.ComplexAnalysis.analyticS_deriv_zero",
+    "ThetaConcavity.ComplexAnalysis.squareRoot_fourth_pos",
+    "ThetaConcavity.ComplexAnalysis.squareRoot_fifth_pos",
+    "ThetaConcavity.ComplexAnalysis.squareRoot_fifth_local_pos",
+    "ThetaConcavity.ComplexAnalysis.squareRoot_not_completely_monotone"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

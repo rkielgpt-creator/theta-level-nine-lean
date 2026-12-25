@@ -1,0 +1,144 @@
+version: v0.4
+project:
+  name: "An exact level-nine counterexample to a theta-derivative Turán conjecture"
+  description: >-
+    A formalization of the main counterexample in Ryan Kielhorn's published paper
+    (Zenodo DOI 10.5281/zenodo.21894000). For the stated Jacobi theta kernel Phi,
+    define J_n(u) as the square of the nth derivative minus the product of the
+    adjacent derivatives. The formalization proves directly that J_9(0) is
+    negative. It establishes the derivative polynomial recurrence, exact
+    rational polynomial certificates, the two adjacent positive derivative
+    signs, and the ninth derivative vanishing at zero. The analytic proof uses
+    local uniform summability of the differentiated Gaussian series and the
+    Jacobi transformation theorem in Mathlib; no derivative or parity assertion
+    is assumed. This refutes Coffey and Csordas's global strict inequality at
+    level nine. The open-interval sign, local logarithmic curvature, failure of complete monotonicity, all fixed-level far-tail sign and odd-order positive zero are also formalized. The result does not establish or refute the Riemann hypothesis.
+  authors: ["Ryan Kielhorn"]
+  responsible_maintainers: ["Ryan Kielhorn"]
+  license: CC-BY-4.0
+classification:
+  arxiv: [math.CA, math.NT]
+  msc2020: [33E05, 26D07, 11M26, 26A48, 41A10]
+sources:
+  - title: "An Exact Level-Nine Counterexample to a Theta-Derivative Turán Conjecture"
+    authors: ["Ryan Kielhorn"]
+    type: paper
+    relationship: formalizes
+    id: "https://doi.org/10.5281/zenodo.21894000"
+    note: "August 2026, Theorem 1.1 and its exact polynomial, tail, exponential and parity certificates."
+  - title: "On the log-concavity of a Jacobi theta function"
+    authors: ["M. W. Coffey", "G. Csordas"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1090/S0025-5718-2013-02681-6"
+    note: "Conjecture 2.5."
+  - title: "Fourier transforms of positive definite kernels and the Riemann xi-function"
+    authors: ["G. Csordas"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1007/s40315-014-0105-8"
+    note: "Open Problem 4.13 and the normalization of the theta kernel."
+  - title: "On the Pólya Frequency Order of the de Bruijn–Newman Kernel: Certified Failure at Order Five"
+    authors: ["W. Michalowski"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.48550/arXiv.2602.20313"
+    note: "Adjacent but distinct result about Toeplitz translation minors, not the derivative inequality."
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  scope: "Exact level-nine counterexample, derivative representation and local interval, both local corollaries, analytic square-root extension, all fixed-level far-tail positivity and the positive odd-order zero."
+  main_results:
+    - declaration: "ThetaLevelNine.eval_Q8"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.eval_Q10"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p8_at_pi_window"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p8_at_fourpi_window"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p10_at_pi_window"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p10_at_fourpi_window"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p8_tail"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.p10_tail"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.phi_ninth_zero"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.phi_eighth_pos"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.phi_tenth_pos"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.level_nine_counterexample"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.phi_derivative_formula"
+      file: "ThetaSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.level_nine_open_interval"
+      file: "ThetaLocal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.local_log_eighth_convex"
+      file: "ThetaLocal.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.J_far_tail"
+      file: "ThetaFarTailAnalytic.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.J9_positive_zero"
+      file: "ThetaFarTailAnalytic.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.phi_real_analytic_everywhere"
+      file: "ThetaGlobalAnalytic.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.J_real_analytic"
+      file: "ThetaGlobalAnalytic.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaLevelNine.J9_odd_transition"
+      file: "ThetaOddTransition.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.analyticS_eq_sqrt"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.evenCoeff_phi_deriv"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.analyticS_deriv_zero"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.squareRoot_fourth_pos"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.squareRoot_fifth_pos"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.squareRoot_fifth_local_pos"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+    - declaration: "ThetaConcavity.ComplexAnalysis.squareRoot_not_completely_monotone"
+      file: "ThetaAnalyticSquareRoot.lean"
+      comparator_config: "comparator.json"
+fidelity:
+  divergences: "The exact kernel and derivative orders are retained. The coarse rational Bernstein bounds and translated-tail proof are direct; the elementary exponential and pi bounds use Mathlib's exact inequalities. The analytic square-root extension is represented by exact even Cauchy coefficients. The far-tail proof uses direct polynomial cancellation and exponentially small omitted modes. The odd-multiplicity result uses an analytic factor at the supremum of the negative set rather than counting zeros. The alternative Taylor certificate is not a separately selected comparison target."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "The published paper discloses substantial Anthropic Claude and OpenAI GPT assistance with research, proof development, exact symbolic checking, adversarial review and writing. Ryan Kielhorn accepts responsibility for the manuscript."
+    - method: agent
+      tool_setup: "ChatGPT Dot (underlying model not exposed) prepared the new Lean formalization of the previously published main counterexample, including its analytic steps and exact rational identities."
+review:
+  status: agent-reviewed
+  notes: "The full local Lean build succeeded with 7,663 jobs. The original twelve named targets separately matched and all three stock kernels passed; the expanded 27-target statement and axiom comparison and three unchanged stock kernels passed. Official Palomar verification remains separate. No independent human referee decision is claimed."

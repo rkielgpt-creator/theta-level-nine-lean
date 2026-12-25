@@ -1,0 +1,3 @@
+Audited 267 safe declarations in 8 project modules.
+Excluded 1 unsafe/partial compiler declarations.
+Axioms reached: [Quot.sound, Classical.choice, propext]
