@@ -2,23 +2,38 @@ version: v0.4
 project:
   name: "An exact level-nine counterexample to a theta-derivative Turán conjecture"
   description: >-
-    A formalization of the main counterexample in Ryan Kielhorn's published paper
-    (Zenodo DOI 10.5281/zenodo.21894000). For the stated Jacobi theta kernel Phi,
-    define J_n(u) as the square of the nth derivative minus the product of the
-    adjacent derivatives. The formalization proves directly that J_9(0) is
-    negative. It establishes the derivative polynomial recurrence, exact
-    rational polynomial certificates, the two adjacent positive derivative
-    signs, and the ninth derivative vanishing at zero. The analytic proof uses
-    local uniform summability of the differentiated Gaussian series and the
-    Jacobi transformation theorem in Mathlib; no derivative or parity assertion
-    is assumed. This refutes Coffey and Csordas's global strict inequality at
-    level nine. The open-interval sign, local logarithmic curvature, failure of complete monotonicity, all fixed-level far-tail sign and odd-order positive zero are also formalized. The result does not establish or refute the Riemann hypothesis.
+    For the published even Jacobi theta series Phi on the real line
+    (Ryan Kielhorn, Zenodo DOI 10.5281/zenodo.21894000), define J_n(u)
+    as Phi^(n)(u)^2 minus Phi^(n-1)(u) Phi^(n+1)(u), for n at least one.
+    The main result is J_9(0)<0, with Phi^(8)(0)>0, Phi^(9)(0)=0 and
+    Phi^(10)(0)>0. This refutes the proposed strict inequality for all
+    positive integer orders and real u. There exists a positive epsilon
+    such that J_9(u)<0 for every real u with |u|<epsilon. On a possibly
+    smaller such interval, Phi^(8) is positive and its logarithm has
+    strictly positive second derivative. For every natural derivative order,
+    the exact differentiated Gaussian series is proved as a function equality
+    on the reals, including the integer-scaled polynomial recurrence, the
+    exact order-eight and order-ten evaluations, four rational Bernstein
+    windows and the two positive polynomial tails for x>=23.
+    The even-coefficient analytic extension of S(t)=Phi(sqrt(t)) agrees
+    with the literal square-root function for 0<=t<1/9. The exact even
+    Taylor coefficient and derivative formulas hold for every natural
+    index; the fourth and fifth derivatives at zero are positive, and
+    the literal square-root function's fifth derivative is positive
+    throughout some right neighborhood of zero. Thus S is not completely
+    monotone on any (0,epsilon) with epsilon>0. For every fixed natural
+    order n>=1 there exists a real threshold U beyond which J_n(u)>0
+    for all u>=U. The kernel and J_n are real analytic at every real
+    center; J_9 has a positive zero of finite odd analytic order.
+    No uniqueness or complete zero count is asserted. The result neither
+    establishes nor refutes the Riemann hypothesis and is distinct from
+    Open Problem 4.14.
   authors: ["Ryan Kielhorn"]
   responsible_maintainers: ["Ryan Kielhorn"]
   license: CC-BY-4.0
 classification:
   arxiv: [math.CA, math.NT]
-  msc2020: [33E05, 26D07, 11M26, 26A48, 41A10]
+  msc2020: ["33E05", "26D07", "11M26", "26A48", "41A10"]
 sources:
   - title: "An Exact Level-Nine Counterexample to a Theta-Derivative Turán Conjecture"
     authors: ["Ryan Kielhorn"]
